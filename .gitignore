@@ -1,0 +1,16 @@
+# Rust build artifacts
+crate/target/
+**/*.rs.bk
+*.pdb
+*.exe
+
+# Local runtime secrets & logs (never commit!)
+vault.enc
+logs/
+*.jsonl
+
+# OS / Editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/

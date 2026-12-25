@@ -1,0 +1,66 @@
+{
+  "cloudflare": {
+    "label": "Cloudflare",
+    "baseUrl": "https://api.cloudflare.com/client/v4",
+    "envVar": "CLOUDFLARE_API_TOKEN",
+    "authHeader": "Authorization",
+    "authPrefix": "Bearer ",
+    "readonlyToken": "",
+    "authFailureCodes": [10000, 9109, 9106, 6003],
+    "verifyPath": "/user/tokens/verify"
+  },
+  "polar-sandbox": {
+    "label": "Polar.sh Sandbox",
+    "baseUrl": "https://sandbox-api.polar.sh/v1",
+    "envVar": "POLAR_SANDBOX_API_TOKEN",
+    "authHeader": "Authorization",
+    "authPrefix": "Bearer ",
+    "readonlyToken": "",
+    "authFailureCodes": [],
+    "verifyPath": "/organizations/"
+  },
+  "polar": {
+    "label": "Polar.sh Production",
+    "baseUrl": "https://api.polar.sh/v1",
+    "envVar": "POLAR_API_TOKEN",
+    "authHeader": "Authorization",
+    "authPrefix": "Bearer ",
+    "readonlyToken": "",
+    "authFailureCodes": [],
+    "verifyPath": "/organizations/"
+  },
+  "github": {
+    "label": "GitHub",
+    "baseUrl": "https://api.github.com",
+    "envVar": "GH_TOKEN",
+    "authHeader": "Authorization",
+    "authPrefix": "Bearer ",
+    "readonlyToken": "",
+    "extraHeaders": {
+      "Accept": "application/vnd.github+json",
+      "X-GitHub-Api-Version": "2022-11-28"
+    },
+    "authFailureCodes": [],
+    "verifyPath": "/user"
+  },
+  "coolify": {
+    "label": "Coolify (loopi.studio)",
+    "baseUrl": "https://coolify.loopi.studio/api/v1",
+    "envVar": "COOLIFY_API_TOKEN",
+    "authHeader": "Authorization",
+    "authPrefix": "Bearer ",
+    "readonlyToken": "",
+    "authFailureCodes": [],
+    "verifyPath": "/version"
+  },
+  "resend": {
+    "label": "Resend",
+    "baseUrl": "https://api.resend.com",
+    "envVar": "RESEND_API_KEY",
+    "authHeader": "Authorization",
+    "authPrefix": "Bearer ",
+    "readonlyToken": "",
+    "authFailureCodes": [],
+    "verifyPath": "/domains"
+  }
+}
