@@ -16,6 +16,10 @@ Single-folder Windows credential-gating CLI for AI coding agents.
    - Optional **Dismiss with a note** box that exits with code `2` and returns `userComment` to the agent
 3. **Single-request execution:** Decrypts the full-access token into a zeroizing buffer, sends that exact request once (with HTTP 3xx redirects disabled so credentials can never follow a redirect), wipes memory, appends a redacted entry to `logs/audit.jsonl`, and exits.
 
+<p align="center">
+  <img src="docs/screenshots/inspection-dialog.png" alt="api-gate native inspection and elevation dialog" width="520" />
+</p>
+
 ## Repository Layout
 
 ```text
@@ -108,6 +112,19 @@ D:\dev\tools\api-gate\api-gate.exe status
 D:\dev\tools\api-gate\api-gate.exe passwd
 D:\dev\tools\api-gate\api-gate.exe remove cloudflare
 ```
+
+<table>
+  <tr>
+    <td align="center" width="50%">
+      <img src="docs/screenshots/store-token-dialog.png" alt="Store full-access API token dialog" width="380" /><br />
+      <sub><code>api-gate set &lt;service&gt;</code></sub>
+    </td>
+    <td align="center" width="50%">
+      <img src="docs/screenshots/change-passphrase-dialog.png" alt="Rotate vault passphrase dialog" width="350" /><br />
+      <sub><code>api-gate passwd</code></sub>
+    </td>
+  </tr>
+</table>
 
 ### 3. Wire `SKILL.md` Into Your Coding Agent
 
